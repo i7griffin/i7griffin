@@ -2,7 +2,7 @@
 
 **`Cybersecurity Student`**
 
-I'm a cybersecurity student passionate about Linux, networking, and vulnerability research. I enjoy solving CTFs, building home labs, and learning offensive security.
+I'm a cybersecurity student passionate about Linux, networking, and cryptography.
 
 <p align="left">
 
