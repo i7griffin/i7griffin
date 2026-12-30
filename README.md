@@ -17,56 +17,45 @@ B.Tech CSE (Cybersecurity) at Shiv Nadar University Chennai, class of 2029. I ho
 
 ## Choose your line
 
-Open a line to see every stop.
+Pick a station and board.
 
-<details>
-<summary><b>Notes line</b> (6 stops)</summary>
+### Notes line
 
-- <a href="https://github.com/i7griffin/overthewire-natas-writeup"><b>overthewire-natas-writeup</b></a>: Project notes and code
-- <a href="https://github.com/i7griffin/overthewire-Krypton-writeup"><b>overthewire-Krypton-writeup</b></a>: Project notes and code
-- <a href="https://github.com/i7griffin/HomeLab"><b>HomeLab</b></a>: Project notes and code
-- <a href="https://github.com/i7griffin/overthewire-bandit-writeup"><b>overthewire-bandit-writeup</b></a>: A brief coverage on my walkthrough on bandit wargames . 
-- <a href="https://github.com/i7griffin/kioptrix-level-1-walkthrough"><b>kioptrix-level-1-walkthrough</b></a>: Project notes and code
-- <a href="https://github.com/i7griffin/Cybersecurity-Portfolio"><b>Cybersecurity-Portfolio</b></a>: My beginner cybersecurity projects and notes
+<a href="https://github.com/i7griffin/overthewire-natas-writeup"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stop0_0-light.svg"><img src="./assets/stop0_0-dark.svg" width="100%" alt="overthewire-natas-writeup"></picture></a>
 
-</details>
+<a href="https://github.com/i7griffin/overthewire-Krypton-writeup"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stop0_1-light.svg"><img src="./assets/stop0_1-dark.svg" width="100%" alt="overthewire-Krypton-writeup"></picture></a>
 
-<details>
-<summary><b>HTML line</b> (1 stops)</summary>
+<a href="https://github.com/i7griffin/HomeLab"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stop0_2-light.svg"><img src="./assets/stop0_2-dark.svg" width="100%" alt="HomeLab"></picture></a>
 
-- <a href="https://github.com/i7griffin/i7griffin.github.io"><b>i7griffin.github.io</b></a>: Project notes and code
+<a href="https://github.com/i7griffin/overthewire-bandit-writeup"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stop0_3-light.svg"><img src="./assets/stop0_3-dark.svg" width="100%" alt="overthewire-bandit-writeup"></picture></a>
 
-</details>
+<a href="https://github.com/i7griffin/kioptrix-level-1-walkthrough"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stop0_4-light.svg"><img src="./assets/stop0_4-dark.svg" width="100%" alt="kioptrix-level-1-walkthrough"></picture></a>
 
-<details>
-<summary><b>C line</b> (1 stops)</summary>
+<a href="https://github.com/i7griffin/Cybersecurity-Portfolio"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stop0_5-light.svg"><img src="./assets/stop0_5-dark.svg" width="100%" alt="Cybersecurity-Portfolio"></picture></a>
 
-- <a href="https://github.com/i7griffin/Isolation-container"><b>Isolation-container</b></a>: A minimal Linux container built from scratch
+### HTML line
 
-</details>
+<a href="https://github.com/i7griffin/i7griffin.github.io"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stop1_0-light.svg"><img src="./assets/stop1_0-dark.svg" width="100%" alt="i7griffin.github.io"></picture></a>
 
-<details>
-<summary><b>C++ line</b> (3 stops)</summary>
+### C line
 
-- <a href="https://github.com/i7griffin/Multi-Client-Chat-Server-"><b>Multi-Client-Chat-Server</b></a>: A Linux-based multi-client chat server built with C++ sockets, supporting real-time communication between multiple users.
-- <a href="https://github.com/i7griffin/CryptoLab"><b>CryptoLab</b></a>: Classical and modern ciphers written by hand
-- <a href="https://github.com/i7griffin/port-scanner"><b>port-scanner</b></a>: Project notes and code
+<a href="https://github.com/i7griffin/Isolation-container"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stop2_0-light.svg"><img src="./assets/stop2_0-dark.svg" width="100%" alt="Isolation-container"></picture></a>
 
-</details>
+### C++ line
 
-<details>
-<summary><b>JavaScript line</b> (1 stops)</summary>
+<a href="https://github.com/i7griffin/Multi-Client-Chat-Server-"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stop3_0-light.svg"><img src="./assets/stop3_0-dark.svg" width="100%" alt="Multi-Client-Chat-Server-"></picture></a>
 
-- <a href="https://github.com/i7griffin/CrewDo"><b>CrewDo</b></a>: A social-first habit tracking platform that uses group accountability, peer pressure, and real-time interaction to improve consistency, featuring proof-based verification and team streak mechanisms.
+<a href="https://github.com/i7griffin/CryptoLab"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stop3_1-light.svg"><img src="./assets/stop3_1-dark.svg" width="100%" alt="CryptoLab"></picture></a>
 
-</details>
+<a href="https://github.com/i7griffin/port-scanner"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stop3_2-light.svg"><img src="./assets/stop3_2-dark.svg" width="100%" alt="port-scanner"></picture></a>
 
-<details>
-<summary><b>Python line</b> (1 stops)</summary>
+### JavaScript line
 
-- <a href="https://github.com/i7griffin/mini-siem"><b>mini-siem</b></a>: Beginner SIEM log monitoring tool in Python
+<a href="https://github.com/i7griffin/CrewDo"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stop4_0-light.svg"><img src="./assets/stop4_0-dark.svg" width="100%" alt="CrewDo"></picture></a>
 
-</details>
+### Python line
+
+<a href="https://github.com/i7griffin/mini-siem"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stop5_0-light.svg"><img src="./assets/stop5_0-dark.svg" width="100%" alt="mini-siem"></picture></a>
 
 <details>
 <summary><b>griffin@sec:~$ whoami</b></summary>
