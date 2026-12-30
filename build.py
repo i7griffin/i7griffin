@@ -24,9 +24,20 @@ def text(x, y, s, size, fill, family="M", extra=""):
 
 def cut(s, n): return s if len(s) <= n else s[:n - 1].rstrip() + "…"
 
+def skyline(name, w, h):
+    if name.startswith("city"): return ""
+    fill, out = ("#14233a" if name.endswith("dark") else "#d5e2f1"), ""
+    for i, x in enumerate(range(6, w - 40, 46)):
+        t = min(h * .7, 30 + (i * 37) % 90)
+        out += f"<rect x='{x}' y='{h - t:.0f}' width='40' height='{t:.0f}' fill='{fill}' opacity='.6'/>"
+        for k in range(int(t // 24)):
+            if (i + k) % 3 == 0:
+                out += f"<rect x='{x + 8 + (k % 2) * 16}' y='{h - t + 8 + k * 22:.0f}' width='5' height='7' fill='{COL[(i + k) % 4]}' opacity='.45'/>"
+    return out
+
 def save(name, w, h, body, bg):
     css = font("H", "head") + font("M", "mono")
-    open(f"assets/{name}.svg", "w").write(f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 {w} {h}'><style>{css}</style><rect width='{w}' height='{h}' rx='14' fill='{bg}'/><defs><pattern id='g' width='48' height='48' patternUnits='userSpaceOnUse'><path d='M48 0H0V48' fill='none' stroke='#7b8ea6' stroke-opacity='.14'/></pattern></defs><rect width='{w}' height='{h}' rx='14' fill='url(#g)' stroke='#33e0f0' stroke-opacity='.35'/>{body}</svg>")
+    open(f"assets/{name}.svg", "w").write(f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 {w} {h}'><style>{css}</style><rect width='{w}' height='{h}' rx='14' fill='{bg}'/><defs><pattern id='g' width='48' height='48' patternUnits='userSpaceOnUse'><path d='M48 0H0V48' fill='none' stroke='#7b8ea6' stroke-opacity='.14'/></pattern></defs><rect width='{w}' height='{h}' rx='14' fill='url(#g)' stroke='#33e0f0' stroke-opacity='.35'/>{skyline(name, w, h)}{body}</svg>")
 
 def train(path, dur, ink, color):
     return f"<circle r='7' fill='{ink}' stroke='{color}' stroke-width='3'><animateMotion dur='{dur}s' repeatCount='indefinite' path='{path}'/></circle>"
@@ -94,10 +105,20 @@ def build(repos, weeks):
     def pic(n, alt, w="100%"):
         return f'<picture><source media="(prefers-color-scheme: light)" srcset="./assets/{n}-light.svg"><img src="./assets/{n}-dark.svg" width="{w}" alt="{escape(alt)}"></picture>'
     cards = "\n".join(f'<a href="{r["html_url"]}">{pic(f"card{n}", r["name"], "49%")}</a>' for n, r in enumerate(repos[:6]))
-    def item(r):
-        note = escape(r["description"] or ABOUT.get(r["name"]) or "Project notes and code")
-        return f'- <a href="{r["html_url"]}"><b>{escape(r["name"].strip("-"))}</b></a>: {note}'
-    stops = "\n\n".join(f"<details>\n<summary><b>{escape(l)} line</b> ({len(rs)} stops)</summary>\n\n" + "\n".join(map(item, rs)) + "\n\n</details>" for l, rs in langs.items())
+    signs = []
+    for i, (lang, rs) in enumerate(langs.items()):
+        c = color.get(lang, COL[5])
+        signs.append(f"### {lang} line")
+        for j, r in enumerate(rs):
+            key = f"stop{i}_{j}"
+            for mode, (bg, ink, mute) in THEMES.items():
+                body = f"<path d='M40 0V90' stroke='{c}' stroke-width='10'/><circle cx='40' cy='45' r='13' fill='{bg}' stroke='{ink}' stroke-width='5'/>"
+                body += text(76, 40, cut(r["name"].strip("-"), 40), 21, ink, "H")
+                body += text(76, 66, cut(r["description"] or ABOUT.get(r["name"]) or "Project notes and code", 85), 13, mute)
+                body += f"<rect x='775' y='29' width='95' height='32' rx='16' fill='{c}'/>" + text(822, 50, "Board", 15, "#070b12", "H", "text-anchor='middle'")
+                save(f"{key}-{mode}", 900, 90, body, bg)
+            signs.append(f'<a href="{r["html_url"]}">{pic(key, r["name"])}</a>')
+    stops = "\n\n".join(signs)
     def button(label, url, col):
         return f'<a href="{url}"><img src="https://img.shields.io/badge/{label}-{col}?style=for-the-badge&labelColor=070b12" alt="{label}"></a>'
     nav = " ".join([button("Portfolio", "https://i7griffin.github.io/", "33e0f0"),
@@ -118,7 +139,7 @@ B.Tech CSE (Cybersecurity) at Shiv Nadar University Chennai, class of 2029. I ho
 
 ## Choose your line
 
-Open a line to see every stop.
+Pick a station and board.
 
 {stops}
 
