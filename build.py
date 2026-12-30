@@ -94,17 +94,46 @@ def build(repos, weeks):
     def pic(n, alt, w="100%"):
         return f'<picture><source media="(prefers-color-scheme: light)" srcset="./assets/{n}-light.svg"><img src="./assets/{n}-dark.svg" width="{w}" alt="{escape(alt)}"></picture>'
     cards = "\n".join(f'<a href="{r["html_url"]}">{pic(f"card{n}", r["name"], "49%")}</a>' for n, r in enumerate(repos[:6]))
+    def item(r):
+        note = escape(r["description"] or ABOUT.get(r["name"]) or "Project notes and code")
+        return f'- <a href="{r["html_url"]}"><b>{escape(r["name"].strip("-"))}</b></a>: {note}'
+    stops = "\n\n".join(f"<details>\n<summary><b>{escape(l)} line</b> ({len(rs)} stops)</summary>\n\n" + "\n".join(map(item, rs)) + "\n\n</details>" for l, rs in langs.items())
+    def button(label, url, col):
+        return f'<a href="{url}"><img src="https://img.shields.io/badge/{label}-{col}?style=for-the-badge&labelColor=070b12" alt="{label}"></a>'
+    nav = " ".join([button("Portfolio", "https://i7griffin.github.io/", "33e0f0"),
+        button("LinkedIn", "https://www.linkedin.com/in/maria-griffin-raj-i-4ab969330/", "ff4d7d"),
+        button("Bandit_writeup", f"https://github.com/{USER}/overthewire-bandit-writeup", "2fbf71"),
+        button("Say_hello", f"https://github.com/{USER}/{USER}/issues/new?title=Hello+Griffin", "f2a900")])
     open("README.md", "w").write(f"""{pic("city", "Maria Griffin Raj: a night city with a passing metro train")}
 
 {pic("map", "Metro map of my repositories by language")}
 
-<p align="center"><a href="https://i7griffin.github.io/">Portfolio</a> | <a href="https://www.linkedin.com/in/maria-griffin-raj-i-4ab969330/">LinkedIn</a></p>
+<p align="center">{nav}</p>
 
 B.Tech CSE (Cybersecurity) at Shiv Nadar University Chennai, class of 2029. I hold the Google Cybersecurity Professional Certificate and practise on OverTheWire, TryHackMe and PortSwigger.
 
 ## Latest stations
 
 {cards}
+
+## Choose your line
+
+Open a line to see every stop.
+
+{stops}
+
+<details>
+<summary><b>griffin@sec:~$ whoami</b></summary>
+
+```text
+name    : Maria Griffin Raj
+study   : B.Tech CSE (Cybersecurity), Shiv Nadar University Chennai
+cert    : Google Cybersecurity Professional Certificate
+into    : Linux, networking, cryptography
+tools   : Python, C, C++, Bash, SQL, Wireshark, Nmap
+```
+
+</details>
 
 ## Service log
 
