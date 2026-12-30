@@ -1,71 +1,27 @@
-# Maria Griffin Raj I
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=i7griffin"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=i7griffin&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=i7griffin&mode=dark&v=2026-11-11" width="100%" alt="GRIFFIN's repositories as a metro map, one line per language" />
+</picture></a>
 
-**`Cybersecurity Student`**
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
 
-I'm a cybersecurity student passionate about Linux, networking, and cryptography.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=i7griffin&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=i7griffin&mode=dark&v=2026-11-11" width="100%" alt="About GRIFFIN: Cybersecurity learner | Google Cybersecurity Cert | Python • SIEM • Wireshark" />
+</picture>
 
-<p align="left">
+<a href="https://github.com/i7griffin/overthewire-bandit-writeup"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=i7griffin&i=0&r=overthewire-bandit-writeup&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=i7griffin&i=0&r=overthewire-bandit-writeup&mode=dark&v=2026-11-11" width="49%" alt="overthewire-bandit-writeup: A brief coverage on my walkthrough on bandit wargames . " /></picture></a> <a href="https://github.com/i7griffin/mini-siem"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=i7griffin&i=1&r=mini-siem&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=i7griffin&i=1&r=mini-siem&mode=dark&v=2026-11-11" width="49%" alt="mini-siem: Beginner SIEM log monitoring tool in Python" /></picture></a>
 
-<a href="https://www.instagram.com/ia.griffin/">
-<img alt="Instagram" title="Follow me on Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=i7griffin&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-stack?username=i7griffin&mode=dark&v=2026-11-11" width="100%" alt="Languages: C++, JavaScript, HTML, Java, Python, C" />
+</picture>
 
-<a href="https://www.linkedin.com/in/maria-griffin-raj-i-4ab969330/">
-<img alt="LinkedIn" title="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=i7griffin&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-log?username=i7griffin&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-<a href="https://github.com/i7griffin">
-<img alt="GitHub Profile" title="Visit my GitHub" src="https://img.shields.io/badge/GitHub-i7griffin-181717?style=for-the-badge&logo=github"/>
-</a>
+<a href="https://github.com/i7griffin">GitHub</a>
 
-
-<a href="https://github.com/i7griffin?tab=repositories&sort=stargazers">
-<img alt="total stars" title="Total stars on GitHub" src="https://custom-icon-badges.demolab.com/github/stars/i7griffin?color=55960c&style=for-the-badge&labelColor=488207&logo=star"/>
-</a>
-
-</p>
-
----
-
-### Languages and Tools
-
-![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Bash](https://img.shields.io/badge/bash-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Linux](https://img.shields.io/badge/linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/ubuntu-%23E95420.svg?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/kali%20linux-%23557C94.svg?style=for-the-badge&logo=kalilinux&logoColor=white)
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232088FF.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-
-![SQL](https://img.shields.io/badge/sql-%230074C1.svg?style=for-the-badge)
-![SQLite](https://img.shields.io/badge/sqlite-%23003B57.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-
-![Nmap](https://img.shields.io/badge/nmap-%230084C1.svg?style=for-the-badge)
-![Wireshark](https://img.shields.io/badge/wireshark-%231679A7.svg?style=for-the-badge&logo=wireshark&logoColor=white)
-
-![VMware](https://img.shields.io/badge/vmware-%23607078.svg?style=for-the-badge&logo=vmware&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/virtualbox-%23183A61.svg?style=for-the-badge&logo=virtualbox&logoColor=white)
-
-![TryHackMe](https://img.shields.io/badge/tryhackme-%23212C42.svg?style=for-the-badge&logo=tryhackme&logoColor=red)
-![PortSwigger](https://img.shields.io/badge/portswigger-%23FF6633.svg?style=for-the-badge)
-
-#
-
-### Featured Repositories
-
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=i7griffin&repo=overthewire-bandit-writeup&theme=github_dark)](https://github.com/i7griffin/overthewire-bandit-writeup)
-
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=i7griffin&repo=Multi-Client-Chat-Server-&theme=github_dark)](https://github.com/i7griffin/Multi-Client-Chat-Server-)
-
-[![More Repositories](https://img.shields.io/badge/Explore-More%20Repositories-181717?style=for-the-badge&logo=github)](https://github.com/i7griffin?tab=repositories)
-
-#
-
-### Stats
-
-![Maria's GitHub stats](https://github-readme-stats.vercel.app/api?username=i7griffin&show_icons=true&theme=github_dark)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=i7griffin&theme=github-dark&border_radius=4.5)
+<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=i7griffin">GitSkins</a></sub>
