@@ -8,9 +8,9 @@ B.Tech CSE (Cybersecurity) at Shiv Nadar University Chennai, class of 2029. I ho
 
 ## Latest stations
 
-<a href="https://github.com/i7griffin/overthewire-natas-writeup"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card0-light.svg"><img src="./assets/card0-dark.svg" width="49%" alt="overthewire-natas-writeup"></picture></a>
-<a href="https://github.com/i7griffin/overthewire-Krypton-writeup"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card1-light.svg"><img src="./assets/card1-dark.svg" width="49%" alt="overthewire-Krypton-writeup"></picture></a>
-<a href="https://github.com/i7griffin/i7griffin.github.io"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card2-light.svg"><img src="./assets/card2-dark.svg" width="49%" alt="i7griffin.github.io"></picture></a>
+<a href="https://github.com/i7griffin/i7griffin.github.io"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card0-light.svg"><img src="./assets/card0-dark.svg" width="49%" alt="i7griffin.github.io"></picture></a>
+<a href="https://github.com/i7griffin/overthewire-natas-writeup"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card1-light.svg"><img src="./assets/card1-dark.svg" width="49%" alt="overthewire-natas-writeup"></picture></a>
+<a href="https://github.com/i7griffin/overthewire-Krypton-writeup"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card2-light.svg"><img src="./assets/card2-dark.svg" width="49%" alt="overthewire-Krypton-writeup"></picture></a>
 <a href="https://github.com/i7griffin/Isolation-container"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card3-light.svg"><img src="./assets/card3-dark.svg" width="49%" alt="Isolation-container"></picture></a>
 <a href="https://github.com/i7griffin/Multi-Client-Chat-Server-"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card4-light.svg"><img src="./assets/card4-dark.svg" width="49%" alt="Multi-Client-Chat-Server-"></picture></a>
 <a href="https://github.com/i7griffin/HomeLab"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card5-light.svg"><img src="./assets/card5-dark.svg" width="49%" alt="HomeLab"></picture></a>
@@ -19,23 +19,23 @@ B.Tech CSE (Cybersecurity) at Shiv Nadar University Chennai, class of 2029. I ho
 
 Pick a station and board.
 
-### Notes line
-
-<a href="https://github.com/i7griffin/overthewire-natas-writeup"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stop0_0-light.svg"><img src="./assets/stop0_0-dark.svg" width="100%" alt="overthewire-natas-writeup"></picture></a>
-
-<a href="https://github.com/i7griffin/overthewire-Krypton-writeup"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stop0_1-light.svg"><img src="./assets/stop0_1-dark.svg" width="100%" alt="overthewire-Krypton-writeup"></picture></a>
-
-<a href="https://github.com/i7griffin/HomeLab"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stop0_2-light.svg"><img src="./assets/stop0_2-dark.svg" width="100%" alt="HomeLab"></picture></a>
-
-<a href="https://github.com/i7griffin/overthewire-bandit-writeup"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stop0_3-light.svg"><img src="./assets/stop0_3-dark.svg" width="100%" alt="overthewire-bandit-writeup"></picture></a>
-
-<a href="https://github.com/i7griffin/kioptrix-level-1-walkthrough"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stop0_4-light.svg"><img src="./assets/stop0_4-dark.svg" width="100%" alt="kioptrix-level-1-walkthrough"></picture></a>
-
-<a href="https://github.com/i7griffin/Cybersecurity-Portfolio"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stop0_5-light.svg"><img src="./assets/stop0_5-dark.svg" width="100%" alt="Cybersecurity-Portfolio"></picture></a>
-
 ### HTML line
 
-<a href="https://github.com/i7griffin/i7griffin.github.io"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stop1_0-light.svg"><img src="./assets/stop1_0-dark.svg" width="100%" alt="i7griffin.github.io"></picture></a>
+<a href="https://github.com/i7griffin/i7griffin.github.io"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stop0_0-light.svg"><img src="./assets/stop0_0-dark.svg" width="100%" alt="i7griffin.github.io"></picture></a>
+
+### Notes line
+
+<a href="https://github.com/i7griffin/overthewire-natas-writeup"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stop1_0-light.svg"><img src="./assets/stop1_0-dark.svg" width="100%" alt="overthewire-natas-writeup"></picture></a>
+
+<a href="https://github.com/i7griffin/overthewire-Krypton-writeup"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stop1_1-light.svg"><img src="./assets/stop1_1-dark.svg" width="100%" alt="overthewire-Krypton-writeup"></picture></a>
+
+<a href="https://github.com/i7griffin/HomeLab"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stop1_2-light.svg"><img src="./assets/stop1_2-dark.svg" width="100%" alt="HomeLab"></picture></a>
+
+<a href="https://github.com/i7griffin/overthewire-bandit-writeup"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stop1_3-light.svg"><img src="./assets/stop1_3-dark.svg" width="100%" alt="overthewire-bandit-writeup"></picture></a>
+
+<a href="https://github.com/i7griffin/kioptrix-level-1-walkthrough"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stop1_4-light.svg"><img src="./assets/stop1_4-dark.svg" width="100%" alt="kioptrix-level-1-walkthrough"></picture></a>
+
+<a href="https://github.com/i7griffin/Cybersecurity-Portfolio"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stop1_5-light.svg"><img src="./assets/stop1_5-dark.svg" width="100%" alt="Cybersecurity-Portfolio"></picture></a>
 
 ### C line
 
